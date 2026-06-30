@@ -1,0 +1,12 @@
+import React from 'react'
+
+export const Footer = () => {
+    return (
+        <div>
+            {/* <h1>Footer works</h1> */}
+
+        </div>
+    )
+}
+
+export default Footer
